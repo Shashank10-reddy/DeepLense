@@ -29,9 +29,6 @@ Check that files use the `.npy` suffix and that class-specific datasets place th
 
 Run pretraining first, or pass the intended path with `--encoder-checkpoint`. Note that regression and the random-feature baseline have default encoder filenames different from the default pretraining output.
 
-### The pretraining train and validation losses use the same data
-
-The current pretraining script points both dataset objects at `Model_I/val`. Change the training dataset to `split='train'` if a separate training split is intended.
 
 ### The simulator cannot import Lenstronomy
 

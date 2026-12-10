@@ -52,6 +52,4 @@ Use `--root` to change the input directory and the relevant `--checkpoint`, `--e
 - **Regression** reads `images/` and `labels.csv`, then creates an 80/20 random split. Its default encoder checkpoint is `lens_model_i_physics.pt`, not the checkpoint produced by the default pretraining command; pass `--encoder-checkpoint checkpoints/lens_model_i_ssl.pt` when that is the intended encoder.
 - **Arc-feature classification** computes handcrafted arc-brightness descriptors directly from images under `Model_IV`; it does not load the ViT encoder.
 
-The default pretraining script currently constructs both its training and validation datasets with `split='val'`. If separate splits are intended, change the training dataset construction in `experiments/pretraining/train.py` to `split='train'` before running it.
-
 Checkpoints are saved when validation performance improves (or, for pretraining, validation loss decreases). Create or verify the required input directories and encoder checkpoints before launching a run.
